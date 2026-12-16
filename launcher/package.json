@@ -1,0 +1,10 @@
+{
+  "name": "reaper-multiplayer-launcher",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reaper Multiplayer Windows launcher prototype",
+  "main": "src/main.js",
+  "scripts": { "start": "electron ." },
+  "engines": { "node": ">=20" },
+  "devDependencies": { "electron": "^39.0.0" }
+}
