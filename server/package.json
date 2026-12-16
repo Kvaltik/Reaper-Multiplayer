@@ -4,7 +4,15 @@
   "private": true,
   "description": "Reaper Multiplayer WebSocket prototype server",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js", "dev": "node --watch src/index.js" },
-  "engines": { "node": ">=20" },
-  "dependencies": { "ws": "^8.18.0" }
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test:client": "node src/test-client.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
 }
