@@ -38,7 +38,6 @@ wss.on("connection", (socket) => {
   for (const other of players.values()) {
     if (other.id !== playerId) {
       send(socket, { type: "PLAYER_JOINED", player: { id: other.id, displayName: other.displayName } });
-      send(other.socket, { type: "PLAYER_JOINED", player: { id: playerId, displayName: player.displayName } });
     }
   }
 
